@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "updated_at": "2026-11-20",
+  "updated_at": "2026-11-29",
   "server": "mc.zgwl.eu.org",
   "musics": [
     {
@@ -281,10 +281,10 @@
       "author": "Knock2",
       "path": {
         "root": "/counter_strike/night_mode/make_u_sweat/",
-        "music": "make_u_sweat.m4a",
+        "music": "make_u_sweat.mp3",
         "icon": "IMG_2541.JPG",
         "hash": {
-          "music": "cf6f456d",
+          "music": "81eff6f4",
           "icon": "fb0cc0a5"
         }
       }
@@ -537,6 +537,19 @@
       }
     },
     {
+      "music_name": "又一个夜晚",
+      "author": "洛天依",
+      "path": {
+        "root": "/lty/又一个夜晚/",
+        "music": "又一个夜晚.mp3",
+        "icon": "IMG_2755.JPG",
+        "hash": {
+          "music": "88577966",
+          "icon": "2d6d4eba"
+        }
+      }
+    },
+    {
       "music_name": "Phigros 结算曲（AT，冰冰冰版）",
       "author": "Xiamen Pigeon Games Network Co., Ltd. 和 Shikana鹿奈",
       "path": {
@@ -637,19 +650,6 @@
         "hash": {
           "music": "1819141c",
           "icon": "a91d3e1c"
-        }
-      }
-    },
-    {
-      "music_name": "Re.Breath 重新呼吸",
-      "author": "Ci茜 和 洛天依",
-      "path": {
-        "root": "/re.breath_重新呼吸/",
-        "music": "re.breath.mp3",
-        "icon": "icon.JPG",
-        "hash": {
-          "music": "77544b55",
-          "icon": "d6fba66c"
         }
       }
     },
