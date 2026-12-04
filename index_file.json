@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-04",
   "server": "mc.zgwl.eu.org",
   "musics": [
     {
@@ -537,19 +537,6 @@
       }
     },
     {
-      "music_name": "又一个夜晚",
-      "author": "洛天依",
-      "path": {
-        "root": "/lty/又一个夜晚/",
-        "music": "又一个夜晚.mp3",
-        "icon": "IMG_2755.JPG",
-        "hash": {
-          "music": "88577966",
-          "icon": "2d6d4eba"
-        }
-      }
-    },
-    {
       "music_name": "Phigros 结算曲（AT，冰冰冰版）",
       "author": "Xiamen Pigeon Games Network Co., Ltd. 和 Shikana鹿奈",
       "path": {
@@ -676,6 +663,32 @@
         "hash": {
           "music": "5c59b6dc",
           "icon": "ce88da10"
+        }
+      }
+    },
+    {
+      "music_name": "你眼中的蓝",
+      "author": "洛天依",
+      "path": {
+        "root": "/voacloid/永不完结的歌/你眼中的蓝/",
+        "music": "你眼中的蓝.mp3",
+        "icon": "IMG_2755.JPG",
+        "hash": {
+          "music": "2580dd69",
+          "icon": "2d6d4eba"
+        }
+      }
+    },
+    {
+      "music_name": "又一个夜晚",
+      "author": "洛天依",
+      "path": {
+        "root": "/voacloid/永不完结的歌/又一个夜晚/",
+        "music": "又一个夜晚.mp3",
+        "icon": "IMG_2755.JPG",
+        "hash": {
+          "music": "88577966",
+          "icon": "2d6d4eba"
         }
       }
     },
