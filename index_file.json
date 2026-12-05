@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "server": "mc.zgwl.eu.org",
   "musics": [
     {
@@ -689,6 +689,19 @@
         "hash": {
           "music": "88577966",
           "icon": "2d6d4eba"
+        }
+      }
+    },
+    {
+      "music_name": "打歌妹",
+      "author": "林树豪",
+      "path": {
+        "root": "/单曲/打歌妹/",
+        "music": "打歌妹.mp3",
+        "icon": "cover.jpg",
+        "hash": {
+          "music": "f1f6d3d7",
+          "icon": "9456df85"
         }
       }
     },
