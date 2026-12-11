@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-11",
   "server": "mc.zgwl.eu.org",
   "musics": [
     {
@@ -212,6 +212,19 @@
       }
     },
     {
+      "music_name": "横行无忌",
+      "author": "Noise Storm",
+      "path": {
+        "root": "/counter_strike/monstercat/crab_rave/",
+        "music": "roundmvpanthem_01.mp3",
+        "icon": "noisestorm_01_png.png",
+        "hash": {
+          "music": "4b9d96d7",
+          "icon": "fe2c74f6"
+        }
+      }
+    },
+    {
       "music_name": "罪犯",
       "author": "F.O.O.L",
       "path": {
@@ -221,6 +234,32 @@
         "hash": {
           "music": "82ea3b2e",
           "icon": "fb83d71f"
+        }
+      }
+    },
+    {
+      "music_name": "断开连接",
+      "author": "Pegboard Nerds",
+      "path": {
+        "root": "/counter_strike/monstercat/disconneted/",
+        "music": "roundmvpanthem_02.mp3",
+        "icon": "pegboardnerds_01_png.png",
+        "hash": {
+          "music": "635987b4",
+          "icon": "8e02c605"
+        }
+      }
+    },
+    {
+      "music_name": "翱翔",
+      "author": "Tristam & Braken",
+      "path": {
+        "root": "/counter_strike/monstercat/flight/",
+        "music": "roundmvpanthem_02.mp3",
+        "icon": "tristam_braken_01_png.png",
+        "hash": {
+          "music": "7df9f755",
+          "icon": "a6e6a69e"
         }
       }
     },
@@ -641,6 +680,19 @@
       }
     },
     {
+      "music_name": "打歌妹",
+      "author": "林树豪",
+      "path": {
+        "root": "/singles/打歌妹/",
+        "music": "打歌妹.mp3",
+        "icon": "cover.jpg",
+        "hash": {
+          "music": "f1f6d3d7",
+          "icon": "9456df85"
+        }
+      }
+    },
+    {
       "music_name": "Valera",
       "author": "阿佛洛狄忒、信号不良ovo 和 m0NESY",
       "path": {
@@ -689,19 +741,6 @@
         "hash": {
           "music": "88577966",
           "icon": "2d6d4eba"
-        }
-      }
-    },
-    {
-      "music_name": "打歌妹",
-      "author": "林树豪",
-      "path": {
-        "root": "/单曲/打歌妹/",
-        "music": "打歌妹.mp3",
-        "icon": "cover.jpg",
-        "hash": {
-          "music": "f1f6d3d7",
-          "icon": "9456df85"
         }
       }
     },
